@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Auth (Firebase)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Simple Auth</h1>
+
+    <section id="forms">
+      <!-- Login form (shown by default) -->
+      <form id="login-form" class="auth-form">
+        <h2>Login</h2>
+        <input id="login-email" type="email" placeholder="Email" required />
+        <input id="login-password" type="password" placeholder="Password" required minlength="6" />
+        <button type="submit">Login</button>
+        <p>New user? <a href="#" id="show-signup">Create account</a></p>
+        <p><a href="#" id="reset-password">Forgot password?</a></p>
+        <div id="login-error" class="error"></div>
+      </form>
+
+      <!-- Signup form (hidden until clicked) -->
+      <form id="signup-form" class="auth-form hidden">
+        <h2>Sign up</h2>
+        <input id="signup-email" type="email" placeholder="Email" required />
+        <input id="signup-password" type="password" placeholder="Password (min 6 chars)" required minlength="6" />
+        <button type="submit">Sign up</button>
+        <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+        <div id="signup-error" class="error"></div>
+      </form>
+    </section>
+
+    <section id="user" class="hidden">
+      <p id="welcome"></p>
+      <button id="logout">Logout</button>
+    </section>
+  </main>
+
+  <!-- App logic (module) -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
