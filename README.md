@@ -28,5 +28,4 @@ This project is a simple authentication system built using HTML, CSS, JavaScript
 
 
 
-   ```bash
-   git clone https://github.com/yourusername/authentication-system.git
+
